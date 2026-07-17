@@ -196,9 +196,10 @@ header .container {
 .hero-section .container {
     max-width: 900px;
     margin: 0 auto;
-    animation: fadeIn 1s ease-out, float 6s ease-in-out infinite; /* Added float animation */
-    transform-style: preserve-3d; /* For 3D perspective */
-    perspective: 1000px; /* For 3D perspective */
+    animation: fadeIn 1s ease-out, float 6s ease-in-out infinite;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4), 0 5px 10px rgba(0,0,0,0.2); /* Initial deep shadow */
 }
 
 .hero-section h1 {
@@ -248,17 +249,17 @@ header .container {
     background-color: var(--color-primary-bg);
     padding: var(--spacing-xl);
     border-radius: 10px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.3); /* Adjusted initial shadow */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4), 0 5px 10px rgba(0,0,0,0.2); /* Deeper initial shadow */
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     text-align: center;
-    animation: float 4s ease-in-out infinite; /* Added float animation */
-    transform-style: preserve-3d; /* For 3D perspective */
-    perspective: 1000px; /* For 3D perspective */
+    animation: float 4s ease-in-out infinite;
+    transform-style: preserve-3d;
+    perspective: 1000px;
 }
 
 .benefit-card:hover {
-    transform: translateY(-15px) scale(1.02); /* Enhanced hover effect */
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5); /* Enhanced shadow on hover */
+    transform: translateY(-20px) scale(1.03); /* More pronounced hover effect */
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6), 0 10px 20px rgba(0,0,0,0.3); /* Deeper shadow on hover */
 }
 
 .benefit-card i {
@@ -351,30 +352,32 @@ header .container {
     background-color: var(--color-secondary-bg);
     padding: var(--spacing-xl);
     border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* Initial shadow for all pricing cards */
     text-align: center;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 450px; /* Ensure cards have similar height */
+    min-height: 450px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border: 1px solid transparent;
+    border: 1px solid transparent; /* Ensure border is present for glowing effect */
 }
 
+/* Vanilla-Tilt applies transforms, so we adjust hover behavior to complement it */
 .pricing-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4); /* Enhanced shadow on hover for non-premium */
 }
 
 .pricing-card.premium {
     background-color: var(--color-primary-bg);
     border-color: var(--color-accent);
-    transform: scale(1.05); /* Highlight premium tier */
     position: relative;
+    /* No direct transform: scale here, Vanilla-Tilt handles 3D perspective */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5), 0 0 0 2px var(--color-accent); /* Initial accent border + deeper shadow */
 }
 
 .pricing-card.premium:hover {
-    transform: translateY(-10px) scale(1.05);
+    /* Glowing border effect */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7), 0 0 15px 5px var(--color-accent); /* Deeper shadow + glowing effect */
 }
 
 .pricing-card h3 {
@@ -525,7 +528,7 @@ header .container {
     background-color: var(--color-secondary-bg);
     padding: var(--spacing-lg);
     border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25); /* Deeper initial shadow */
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     display: flex;
     flex-direction: column;
@@ -533,8 +536,7 @@ header .container {
 }
 
 .job-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4); /* Deeper shadow on hover */
 }
 
 .job-card h3 {
@@ -600,7 +602,12 @@ header .container {
     background-color: var(--color-primary-bg);
     padding: var(--spacing-xl);
     border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* Deeper initial shadow */
+    transition: box-shadow 0.3s ease;
+}
+
+.contact-info:hover, .contact-form-container:hover {
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4); /* Deeper shadow on hover */
 }
 
 .contact-info h3, .contact-form-container h3 {
@@ -788,15 +795,15 @@ footer {
 @keyframes float {
     0% {
         transform: translateY(0px) rotateX(0deg);
-        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.4), 0 5px 10px rgba(0,0,0,0.2); /* Deeper initial shadow */
     }
     50% {
-        transform: translateY(-15px) rotateX(2deg);
-        box-shadow: 0 25px 40px rgba(0,0,0,0.5);
+        transform: translateY(-20px) rotateX(3deg); /* More pronounced float */
+        box-shadow: 0 30px 50px rgba(0,0,0,0.6), 0 10px 20px rgba(0,0,0,0.3); /* Deeper mid-float shadow */
     }
     100% {
         transform: translateY(0px) rotateX(0deg);
-        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.4), 0 5px 10px rgba(0,0,0,0.2); /* Deeper end shadow */
     }
 }
 
