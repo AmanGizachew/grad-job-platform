@@ -196,7 +196,9 @@ header .container {
 .hero-section .container {
     max-width: 900px;
     margin: 0 auto;
-    animation: fadeIn 1s ease-out;
+    animation: fadeIn 1s ease-out, float 6s ease-in-out infinite; /* Added float animation */
+    transform-style: preserve-3d; /* For 3D perspective */
+    perspective: 1000px; /* For 3D perspective */
 }
 
 .hero-section h1 {
@@ -246,14 +248,17 @@ header .container {
     background-color: var(--color-primary-bg);
     padding: var(--spacing-xl);
     border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3); /* Adjusted initial shadow */
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     text-align: center;
+    animation: float 4s ease-in-out infinite; /* Added float animation */
+    transform-style: preserve-3d; /* For 3D perspective */
+    perspective: 1000px; /* For 3D perspective */
 }
 
 .benefit-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    transform: translateY(-15px) scale(1.02); /* Enhanced hover effect */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5); /* Enhanced shadow on hover */
 }
 
 .benefit-card i {
@@ -777,6 +782,21 @@ footer {
     to {
         opacity: 1;
         transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px) rotateX(0deg);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+    50% {
+        transform: translateY(-15px) rotateX(2deg);
+        box-shadow: 0 25px 40px rgba(0,0,0,0.5);
+    }
+    100% {
+        transform: translateY(0px) rotateX(0deg);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
     }
 }
 
