@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - NextStep Careers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">NextStep</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jobs.html">Job Listings</a></li>
+                <li><a href="pricing.html" class="active">Pricing</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="burger" id="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pricing-section">
+            <div class="container">
+                <h2>Flexible Plans for Every Graduate</h2>
+                <p class="subheading">Choose the plan that best fits your job search needs.</p>
+
+                <div class="pricing-toggle">
+                    <button class="toggle-btn active" data-period="monthly">Monthly</button>
+                    <button class="toggle-btn" data-period="annually">Annually <span class="badge">Save 20%</span></button>
+                </div>
+
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3>Free Tier</h3>
+                        <p class="price">$0<span>/month</span></p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Limited Job Listings</li>
+                            <li><i class="fas fa-check-circle"></i> Basic Profile Creation</li>
+                            <li><i class="fas fa-check-circle"></i> Standard Application Process</li>
+                            <li class="disabled"><i class="fas fa-times-circle"></i> Priority Applications</li>
+                            <li class="disabled"><i class="fas fa-times-circle"></i> Resume Review</li>
+                            <li class="disabled"><i class="fas fa-times-circle"></i> Direct Recruiter Messaging</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary">Get Started Free</a>
+                    </div>
+
+                    <div class="pricing-card premium">
+                        <h3>Premium Subscription</h3>
+                        <p class="price monthly-price">$29<span>/month</span></p>
+                        <p class="price annually-price hidden">$279<span>/year</span></p>
+                        <p class="price-info annually-price hidden">($23.25/month billed annually)</p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Unlimited Job Listings</li>
+                            <li><i class="fas fa-check-circle"></i> Priority Applications</li>
+                            <li><i class="fas fa-check-circle"></i> Professional Resume Review</li>
+                            <li><i class="fas fa-check-circle"></i> Direct Messaging with Recruiters</li>
+                            <li><i class="fas fa-check-circle"></i> Advanced Profile Analytics</li>
+                            <li><i class="fas fa-check-circle"></i> Exclusive Career Webinars</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Go Premium</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>NextStep</h3>
+                    <p>Your pathway to a professional career.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="jobs.html">Job Listings</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NextStep Careers. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

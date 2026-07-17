@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Listings - NextStep Careers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">NextStep</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jobs.html" class="active">Job Listings</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="burger" id="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="job-listings-section">
+            <div class="container">
+                <h2>Explore Entry-Level Opportunities</h2>
+                <div class="filters-container">
+                    <select id="industryFilter">
+                        <option value="">All Industries</option>
+                        <option value="tech">Technology</option>
+                        <option value="finance">Finance</option>
+                        <option value="marketing">Marketing</option>
+                        <option value="healthcare">Healthcare</option>
+                        <option value="education">Education</option>
+                    </select>
+                    <select id="locationFilter">
+                        <option value="">All Locations</option>
+                        <option value="remote">Remote</option>
+                        <option value="new-york">New York, NY</option>
+                        <option value="san-francisco">San Francisco, CA</option>
+                        <option value="chicago">Chicago, IL</option>
+                    </select>
+                    <select id="typeFilter">
+                        <option value="">All Types</option>
+                        <option value="remote">Remote</option>
+                        <option value="in-office">In-office</option>
+                        <option value="hybrid">Hybrid</option>
+                    </select>
+                </div>
+
+                <div class="job-cards-grid" id="jobCardsGrid">
+                    <!-- Example Job Card 1 -->
+                    <div class="job-card" data-industry="tech" data-location="remote" data-type="remote">
+                        <h3>Junior Software Engineer</h3>
+                        <p class="company">Tech Innovators Inc.</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Remote</p>
+                        <p class="description">Seeking a motivated Junior Software Engineer to join our dynamic remote team. Proficiency in Python or JavaScript preferred.</p>
+                        <a href="#" class="btn btn-secondary">View Details</a>
+                    </div>
+                    <!-- Example Job Card 2 -->
+                    <div class="job-card" data-industry="finance" data-location="new-york" data-type="in-office">
+                        <h3>Financial Analyst Trainee</h3>
+                        <p class="company">Global Capital Group</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> New York, NY</p>
+                        <p class="description">Entry-level position for a recent graduate passionate about financial markets and data analysis.</p>
+                        <a href="#" class="btn btn-secondary">View Details</a>
+                    </div>
+                    <!-- Example Job Card 3 -->
+                    <div class="job-card" data-industry="marketing" data-location="chicago" data-type="hybrid">
+                        <h3>Marketing Coordinator</h3>
+                        <p class="company">Creative Solutions Agency</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Chicago, IL (Hybrid)</p>
+                        <p class="description">Assist in developing and executing marketing campaigns. Strong communication skills required.</p>
+                        <a href="#" class="btn btn-secondary">View Details</a>
+                    </div>
+                    <!-- Example Job Card 4 -->
+                    <div class="job-card" data-industry="tech" data-location="san-francisco" data-type="in-office">
+                        <h3>Entry-Level UX Designer</h3>
+                        <p class="company">Innovate UX Studio</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> San Francisco, CA</p>
+                        <p class="description">Opportunity for a design-focused graduate to contribute to user experience projects.</p>
+                        <a href="#" class="btn btn-secondary">View Details</a>
+                    </div>
+                     <!-- Example Job Card 5 -->
+                     <div class="job-card" data-industry="healthcare" data-location="remote" data-type="remote">
+                        <h3>Healthcare IT Support</h3>
+                        <p class="company">MediConnect Solutions</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Remote</p>
+                        <p class="description">Provide technical support for healthcare software. Ideal for tech-savvy graduates.</p>
+                        <a href="#" class="btn btn-secondary">View Details</a>
+                    </div>
+                     <!-- Example Job Card 6 -->
+                     <div class="job-card" data-industry="education" data-location="new-york" data-type="in-office">
+                        <h3>Educational Program Assistant</h3>
+                        <p class="company">Future Learners Institute</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> New York, NY</p>
+                        <p class="description">Support the development and implementation of educational programs. Excellent organizational skills needed.</p>
+                        <a href="#" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>NextStep</h3>
+                    <p>Your pathway to a professional career.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="jobs.html">Job Listings</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NextStep Careers. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
